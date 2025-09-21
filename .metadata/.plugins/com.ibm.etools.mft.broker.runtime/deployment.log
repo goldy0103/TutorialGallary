@@ -1,0 +1,15 @@
+CommonLib>>ACE12>>EG1>>SUCCESS>>1723954773985
+BIP9332I<<SharedLibrary 'CommonLib' has been created successfully. <<1723954773985
+BIP9326I<<The source 'CommonLibproject.generated.bar' has been successfully deployed. <<1723954773985
+shlib2>>ACE12>>EG1>>SUCCESS>>1723954774988
+BIP9332I<<SharedLibrary 'shlib2' has been created successfully. <<1723954774988
+BIP9326I<<The source 'shlib2project.generated.bar' has been successfully deployed. <<1723954774988
+shlib1>>ACE12>>EG1>>SUCCESS>>1723954775307
+BIP9332I<<SharedLibrary 'shlib1' has been created successfully. <<1723954775307
+BIP9326I<<The source 'shlib1project.generated.bar' has been successfully deployed. <<1723954775307
+App2>>ACE12>>EG1>>SUCCESS>>1723954775574
+BIP9332I<<Application 'App2' has been created successfully. <<1723954775574
+BIP9326I<<The source 'App2project.generated.bar' has been successfully deployed. <<1723954775574
+App1>>ACE12>>EG1>>SUCCESS>>1723954775873
+BIP9332I<<Application 'App1' has been created successfully. <<1723954775873
+BIP9326I<<The source 'App1project.generated.bar' has been successfully deployed. <<1723954775873
